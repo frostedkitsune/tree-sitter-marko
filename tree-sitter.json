@@ -1,0 +1,41 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "marko",
+      "camelcase": "Marko",
+      "title": "Marko",
+      "scope": "source.marko",
+      "file-types": [
+        "marko"
+      ],
+      "injection-regex": "^marko$",
+      "class-name": "TreeSitterMarko",
+      "highlights": "queries/highlights.scm"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Marko grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "frostedkitsune",
+        "email": "frostedkitsune@protonmail.com",
+        "url": "https://github.com/frostedkitsune"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/frostedkitsune/tree-sitter-marko"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
